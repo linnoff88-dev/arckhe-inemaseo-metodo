@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# auditoria.sh — raio-x de SEO técnico de um site, só leitura (passo 1 do método inemaSEO).
+# auditoria.sh — raio-x de SEO técnico de um site, só leitura (passo 1 do método ARCKHÉSEO).
 # Confere: redirecionamento www/sem www, robots.txt, sitemaps (quantas URLs, quantas com hreflang),
 # llms.txt, e para cada página: status, <title>, canonical, hreflang, meta robots, JSON-LD (@type) e
 # quantos links internos ela tem no HTML que o servidor entrega (o que o buscador vê sem rodar JS).

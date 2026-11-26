@@ -1,4 +1,4 @@
-ï»¿# ê°Å¸âÅ½ inemaSEO ê¢â¬â seu site em destaque
+ï»¿# ê°Å¸âÅ½ ARCKHÉSEO ê¢â¬â seu site em destaque
 
 <div align="center">
   <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
@@ -8,15 +8,15 @@
 
 **ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
 
-[![inemaSEO ê¢â¬â seu site em destaque](guia/assets/banner.jpg)](https://inematds.github.io/inemaseo-metodo/guia/)
+[![ARCKHÉSEO ê¢â¬â seu site em destaque](guia/assets/banner.jpg)](https://linnoff88-dev.github.io/arckhe-/guia/)
 
-O mêÂ©todo que usamos no ecossistema INEMA para ser encontrado no **Google**, no **Bing** e nas respostas
+O mêÂ©todo que usamos no ecossistema ARCKHÉ para ser encontrado no **Google**, no **Bing** e nas respostas
 das **IAs** (ChatGPT, Perplexity, Copilot, AI Overviews), sem ferramenta paga e sem conteêÂºdo inventado.
 Agentes de IA fazem o trabalho repetitivo; o humano decide.
 
 ## ê°Å¸ââ Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/inemaseo-metodo/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-/guia/**
 
 ê°Å¸Å½Â¬ VêÂ­deo: https://www.youtube.com/watch?v=RIJ3lUGQJL8
 
@@ -52,16 +52,16 @@ Nada aqui tem chave, ID ou dado de site: tudo entra por variêÂ¡vel de ambie
 
 ## Projetos relacionados
 
-- [WebMCP Readiness](https://webmcp.inema.pro/): teste se o seu site estêÂ¡ pronto para agentes de IA.
-- [FormaêÂ§êÂ£o WebMCP](https://inematds.github.io/webmcp-1-formacao/): cinco cursos, do zero ao expert.
-- [AIV 2026 ê¢â¬â AI Visibility](https://inematds.github.io/aiv2026/guia/): playbook de AEO/GEO.
-- [WebMCP no Eventos INEMA](https://eventos.inema.pro/webmcp/)
-- [claude-seo](https://github.com/inematds/claude-seo): skill de anêÂ¡lise de SEO para o Claude Code.
-- [Aprender IA no INEMA.CLUB](https://www.inema.club/aprender-inteligencia-artificial/)
+- [WebMCP Readiness](https://webmcp.ARCKHÉ.pro/): teste se o seu site estêÂ¡ pronto para agentes de IA.
+- [FormaêÂ§êÂ£o WebMCP](https://linnoff88-dev.github.io/arckhe-/): cinco cursos, do zero ao expert.
+- [AIV 2026 ê¢â¬â AI Visibility](https://linnoff88-dev.github.io/arckhe-/guia/): playbook de AEO/GEO.
+- [WebMCP no Eventos ARCKHÉ](https://eventos.ARCKHÉ.pro/webmcp/)
+- [claude-seo](https://github.com/linnoff88-dev/claude-seo): skill de anêÂ¡lise de SEO para o Claude Code.
+- [Aprender IA no ARCKHÉ AI](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
 
 ---
 
-LicenêÂ§a MIT êÂ· [INEMA.CLUB](https://inema.club)
+LicenêÂ§a MIT êÂ· [ARCKHÉ AI](https://ARCKHÉ AI)
 
 ---
 

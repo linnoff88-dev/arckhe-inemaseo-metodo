@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""gsc_semanal.py — export semanal do Google Search Console SEPARANDO A MARCA (passo de mediçêo do inemaSEO).
+"""gsc_semanal.py — export semanal do Google Search Console SEPARANDO A MARCA (passo de mediçêo do ARCKHÉSEO).
 
 Por que separar: no começo quase todo clique vem de quem já procura o seu nome. O número que mostra se o
 SEO está funcionando é o de consultas SEM a marca (gente que nêo te conhecia e te achou).
