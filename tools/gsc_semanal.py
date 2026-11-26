@@ -1,18 +1,18 @@
 #!/usr/bin/env python3
-"""gsc_semanal.py — export semanal do Google Search Console SEPARANDO A MARCA (passo de medição do inemaSEO).
+"""gsc_semanal.py — export semanal do Google Search Console SEPARANDO A MARCA (passo de mediçêo do inemaSEO).
 
 Por que separar: no começo quase todo clique vem de quem já procura o seu nome. O número que mostra se o
-SEO está funcionando é o de consultas SEM a marca (gente que não te conhecia e te achou).
+SEO está funcionando é o de consultas SEM a marca (gente que nêo te conhecia e te achou).
 
-Autenticação: Application Default Credentials do gcloud, com o escopo do Search Console:
+Autenticaçêo: Application Default Credentials do gcloud, com o escopo do Search Console:
     gcloud auth application-default login \
       --scopes=https://www.googleapis.com/auth/webmasters.readonly,https://www.googleapis.com/auth/cloud-platform
 Variáveis:
     GSC_SITES      propriedades, separadas por vírgula (ex.: "sc-domain:seusite.com,sc-domain:outro.com")
-    GSC_MARCA      regex da marca (ex.: "seusite|seu nome|erro comum de digitação")
+    GSC_MARCA      regex da marca (ex.: "seusite|seu nome|erro comum de digitaçêo")
     GSC_QUOTA_PROJ projeto do Google Cloud que paga a cota (header x-goog-user-project)
 Uso: python3 tools/gsc_semanal.py [--dias 7] [--saida dados/gsc]
-Saída: <fim>_<site>_sem-marca.csv (query, page, cliques, impressões, ctr, posição) e resumo.csv (1 linha/semana/site).
+Saída: <fim>_<site>_sem-marca.csv (query, page, cliques, impressões, ctr, posiçêo) e resumo.csv (1 linha/semana/site).
 """
 import csv, datetime, json, os, pathlib, re, subprocess, sys, urllib.parse, urllib.request
 
@@ -58,7 +58,7 @@ with open(resumo, 'a', newline='') as fr:
             if len(page) < 25000:
                 break
             start += 25000
-        # Some pela dimensão "query" sozinha: com query+page a mesma busca conta uma vez por página.
+        # Some pela dimensêo "query" sozinha: com query+page a mesma busca conta uma vez por página.
         qs = query(site, {**base, 'dimensions': ['query'], 'rowLimit': 25000})
         marca = [r for r in qs if MARCA.search(r['keys'][0])]
         sem_q = [r for r in qs if not MARCA.search(r['keys'][0])]
@@ -71,7 +71,7 @@ with open(resumo, 'a', newline='') as fr:
             for r in sorted(sem, key=lambda r: -r['impressions']):
                 w.writerow([r['keys'][0], r['keys'][1], int(r['clicks']), int(r['impressions']),
                             round(r['ctr'], 4), round(r['position'], 1)])
-        # "Anônimas": o Google esconde consultas raras quando a dimensão é query; é o que sobra do total.
+        # "Anônimas": o Google esconde consultas raras quando a dimensêo é query; é o que sobra do total.
         linha = [round(tot['clicks']), round(tot['impressions']), s(marca, 'clicks'), s(marca, 'impressions'),
                  s(sem_q, 'clicks'), s(sem_q, 'impressions'),
                  round(tot['clicks']) - s(marca, 'clicks') - s(sem_q, 'clicks'),

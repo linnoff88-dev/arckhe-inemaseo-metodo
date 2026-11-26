@@ -4,9 +4,9 @@ principal (ex.: cada curso no GitHub Pages -> a ficha dele no site). Autoridade 
 link pra ninguém.
 
 Regras de segurança (as mesmas que usamos):
-  - Dry-run por padrão: só mostra o que faria. --apply grava; --commit também commita e faz push.
-  - Pula repo com alterações não commitadas, repo fora da branch esperada e repo sem HTML.
-  - Marcador no bloco (<!-- link-de-volta:v1 -->): rodar de novo não duplica.
+  - Dry-run por padrêo: só mostra o que faria. --apply grava; --commit também commita e faz push.
+  - Pula repo com alterações nêo commitadas, repo fora da branch esperada e repo sem HTML.
+  - Marcador no bloco (<!-- link-de-volta:v1 -->): rodar de novo nêo duplica.
   - Se o index.html for só um <meta refresh> (comum em sites gerados), o link vai na página de destino.
 
 Mapa (JSON): [{"repo": "/caminho/do/repo", "destino": "https://www.seusite.com/cursos/x/", "rotulo": "Ficha completa"}]
@@ -38,7 +38,7 @@ def bloco(item):
 def processa(item):
     repo = pathlib.Path(item['repo']).expanduser()
     if git(repo, 'status', '--porcelain', '--untracked-files=no'):
-        return 'PULA: alterações não commitadas'
+        return 'PULA: alterações nêo commitadas'
     if git(repo, 'rev-parse', '--abbrev-ref', 'HEAD') != BRANCH:
         return f'PULA: fora da branch {BRANCH}'
     alvo = repo / 'index.html'

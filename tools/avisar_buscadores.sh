@@ -1,10 +1,10 @@
 #!/usr/bin/env bash
 # avisar_buscadores.sh — avisa o Bing (Webmaster API) e o IndexNow (Bing, Yandex, Seznam, Naver...)
-# que estas URLs são novas ou mudaram. Rode depois de cada publicação.
+# que estas URLs sêo novas ou mudaram. Rode depois de cada publicaçêo.
 #
 # Antes de usar:
 #  - IndexNow: crie uma chave (32+ caracteres hex) e publique-a em https://<host>/<chave>.txt
-#    contendo só a chave. Não é segredo: é pública por design.
+#    contendo só a chave. Nêo é segredo: é pública por design.
 #  - Bing Webmaster (opcional): bing.com/webmasters -> Settings -> API access -> gere a chave e exporte
 #    BING_API_KEY. O site precisa estar verificado nessa conta. Cota típica: 10 mil URLs/dia.
 #
@@ -17,7 +17,7 @@ HOST=$(head -1 "$LIST" | sed -E 's#https?://([^/]+).*#\1#')
 ruins=0
 while read -r u; do
   [ -z "$u" ] && continue
-  c=$(curl -4 -m 20 -s -o /dev/null -w '%{http_code}' "$u"); [ "$c" = 200 ] || { echo "NÃO 200 ($c): $u"; ruins=$((ruins+1)); }
+  c=$(curl -4 -m 20 -s -o /dev/null -w '%{http_code}' "$u"); [ "$c" = 200 ] || { echo "NêO 200 ($c): $u"; ruins=$((ruins+1)); }
 done < "$LIST"
 [ "$ruins" = 0 ] || { echo "corrija as URLs acima antes de avisar"; exit 1; }
 
