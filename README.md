@@ -55,4 +55,4 @@ Nada aqui tem chave, ID ou dado de site: tudo entra por variável de ambiente ou
 
 ---
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemaseo-metodo)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemaseo-metodo/guia/index.html)
