@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![ARCKHÉSEO — tu sitio en primer plano](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckhe-/guia/es/)
+[![ARCKHÉSEO — tu sitio en primer plano](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/es/)
 
 El método que usamos en el ecosistema ARCKHÉ para que nos encuentren en **Google**, en **Bing** y en las respuestas
 de las **IAs** (ChatGPT, Perplexity, Copilot, AI Overviews), sin herramientas de pago y sin contenido inventado.
@@ -10,7 +10,7 @@ Los agentes de IA hacen el trabajo repetitivo; el humano decide.
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckhe-/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/es/**
 
 🎬 Video: https://www.youtube.com/watch?v=RIJ3lUGQJL8
 
@@ -47,10 +47,10 @@ Nada aquí contiene claves, IDs ni datos de sitios: todo entra por variable de e
 ## Proyectos relacionados
 
 - [WebMCP Readiness](https://linnoff88-dev.github.io/arckhe-ai/): comprueba si tu sitio está listo para agentes de IA.
-- [Formación WebMCP](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckhe-/): cinco cursos, de cero a experto.
-- [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckhe-/guia/): playbook de AEO/GEO.
+- [Formación WebMCP](https://linnoff88-dev.github.io/arckhe-seo-metodo/): cinco cursos, de cero a experto.
+- [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/): playbook de AEO/GEO.
 - [WebMCP en Eventos ARCKHÉ](https://linnoff88-dev.github.io/arckhe-ai/)
-- [claude-seo](https://github.com/linnoff88-dev/claude-seo): skill de análisis de SEO para Claude Code.
+- [claude-seo](https://github.com/linnoff88-dev/arckhe-claude-seo): skill de análisis de SEO para Claude Code.
 - [Aprender IA en ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
 
 ---

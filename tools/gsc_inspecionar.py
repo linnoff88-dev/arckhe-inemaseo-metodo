@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 """gsc_inspecionar.py — pergunta ao Google, URL por URL, se a página está indexada (URL Inspection API).
 
-Mostra o estado ("Enviada e indexada", "Detectada, mas nêo indexada", "O Google nêo reconhece o URL"...),
+Mostra o estado ("Enviada e indexada", "Detectada, mas não indexada", "O Google não reconhece o URL"...),
 a data do último rastreamento e qual canônico o Google escolheu. Use depois de publicar páginas novas
-para saber quais ainda precisam de "Solicitar indexaçêo" no painel (a API é só leitura).
+para saber quais ainda precisam de "Solicitar indexação" no painel (a API é só leitura).
 
-Mesma autenticaçêo e variáveis do gsc_semanal.py (GSC_QUOTA_PROJ). Cota: ~2.000 inspeções/dia por site.
+Mesma autenticação e variáveis do gsc_semanal.py (GSC_QUOTA_PROJ). Cota: ~2.000 inspeções/dia por site.
 Uso: python3 tools/gsc_inspecionar.py sc-domain:seusite.com https://www.seusite.com/pagina/ [...]
 """
 import json, os, subprocess, sys, urllib.request

@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![arckheSEO — seu site em destaque](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckheseo-metodo/guia/)
+[![arckheSEO — seu site em destaque](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/)
 
 O método que usamos no ecossistema ARCKHÉ AI para ser encontrado no **Google**, no **Bing** e nas respostas
 das **IAs** (ChatGPT, Perplexity, Copilot, AI Overviews), sem ferramenta paga e sem conteúdo inventado.
@@ -10,7 +10,7 @@ Agentes de IA fazem o trabalho repetitivo; o humano decide.
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckheseo-metodo/guia/**
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=RIJ3lUGQJL8
 
@@ -46,13 +46,13 @@ Nada aqui tem chave, ID ou dado de site: tudo entra por variável de ambiente ou
 
 ## Projetos relacionados
 
-- [WebMCP Readiness](https://webmcp.https://linnoff88-dev.github.io/arckhe-inemaseo-metodo/): teste se o seu site está pronto para agentes de IA.
-- [Formação WebMCP](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/webmcp-1-formacao/): cinco cursos, do zero ao expert.
-- [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/aiv2026/guia/): playbook de AEO/GEO.
-- [WebMCP no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemaseo-metodo/webmcp/)
-- [claude-seo](https://github.com/linnoff88-dev/claude-seo): skill de análise de SEO para o Claude Code.
-- [Aprender IA no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-arckheseo-metodo/arckhe-arckheseo-metodo/aprender-inteligencia-artificial/)
+- [WebMCP Readiness](https://webmcp.https://linnoff88-dev.github.io/arckhe-seo-metodo/): teste se o seu site está pronto para agentes de IA.
+- [Formação WebMCP](https://linnoff88-dev.github.io/arckhe-seo-metodo/): cinco cursos, do zero ao expert.
+- [AIV 2026 — AI Visibility](https://linnoff88-dev.github.io/arckhe-seo-metodo/): playbook de AEO/GEO.
+- [WebMCP no Eventos ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/)
+- [claude-seo](https://github.com/linnoff88-dev/arckhe-claude-seo): skill de análise de SEO para o Claude Code.
+- [Aprender IA no ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/)
 
 ---
 
-Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-inemaseo-metodo/guia/index.html)
+Licença MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-seo-metodo/guia/index.html)
